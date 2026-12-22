@@ -1,5 +1,14 @@
 # ML Foundations
 
+## Lab sequence
+
+- [Lab 02](Lab02.ipynb) — Examples, features, weights, bias and error
+- [Lab 03](Lab03.ipynb) — Derivatives, gradient descent and learning rates
+- [Lab 04](Lab04.ipynb) — Generalization, splits and distribution shift
+- [Lab 01](Lab01.ipynb) — Integrated regression, logistic regression and softmax practice
+
+Open all notebooks with `python -m notebook` from the repository root. The sequence above follows prerequisite order.
+
 [Lab 01](Lab01.ipynb) contains three worked exercises with prediction prompts, numerical checks and space for your answers. You need basic Python, arithmetic and familiarity with arrays. The opening cells introduce dot products, derivatives and the NumPy conventions used here.
 
 ## First-time setup on macOS or Linux
