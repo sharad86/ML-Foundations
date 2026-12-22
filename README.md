@@ -2,21 +2,21 @@
 
 ## Lab sequence
 
-- [Lab 02](Lab02.ipynb) — Examples, features, weights, bias and error
-- [Lab 03](Lab03.ipynb) — Derivatives, gradient descent and learning rates
-- [Lab 04](Lab04.ipynb) — Generalization, splits and distribution shift
-- [Lab 01](Lab01.ipynb) — Integrated regression, logistic regression and softmax practice
+| Lab | Chapters | Topics |
+| --- | --- | --- |
+| [01](Lab01.ipynb) | 1–2, start of 3 | Examples, features, labels, leakage, weights, bias, error and MAE |
+| [02](Lab02.ipynb) | 3–4 | Loss, derivatives, gradient descent, learning rates and convergence |
+| [03](Lab03.ipynb) | 5–6 | Generalization, train/validation/test splits, model fit, interactions and distribution shift |
+| [04](Lab04.ipynb) | 7–8, with a recap of 1–6 | Linear regression and baselines, binary logistic regression and threshold metrics, then multiclass softmax and macro recall |
 
-Open all notebooks with `python -m notebook` from the repository root. The sequence above follows prerequisite order.
-
-[Lab 01](Lab01.ipynb) contains three worked exercises with prediction prompts, numerical checks and space for your answers. You need basic Python, arithmetic and familiarity with arrays. The opening cells introduce dot products, derivatives and the NumPy conventions used here.
+Work through the notebooks in numeric order. Lab 04 starts with a regression recap, then covers Chapter 7 binary classification with sigmoid, cross-entropy, gradients, L2 and cost-based thresholds. It closes with Chapter 8 multiclass classification using one-hot labels, softmax, cross-entropy, score and weight gradients, and per-class evaluation.
 
 ## First-time setup on macOS or Linux
 
 Use a Python installation with venv. Tested locally with Python 3.9.6. For a new installation use Python 3.11 or 3.12.
 
 ```sh
-git clone https://github.com/sharad86/ML-Foundations.git
+git clone --branch codex/ml-foundations-lab01 https://github.com/sharad86/ML-Foundations.git
 cd ML-Foundations
 python3 -m venv .venv
 source .venv/bin/activate
@@ -30,15 +30,15 @@ From the repository root in a new terminal, run
 
 ```sh
 source .venv/bin/activate
-python -m notebook Lab01.ipynb
+python -m notebook
 ```
 
 1. Keep Terminal running. If the browser does not open, copy the local URL printed by Jupyter into Chrome. Keep the token private.
-2. Select Python 3 if prompted. Run the setup cell with Shift+Enter. The dot product should print 150.
+2. Open Lab 01 to start the sequence, or select the lab you want to continue. Select Python 3 if prompted. Run the setup cell with Shift+Enter.
 3. Work downward with Shift+Enter. Predict the result before running each worked example. Edit each **Your response** cell by double-clicking it. Press Shift+Enter to render it and save with Cmd+S or Ctrl+S.
 4. Use Kernel → Restart Kernel and Run All Cells to check reproducibility. Save, then stop the server with Ctrl+C in Terminal and confirm when prompted.
 
-## Data and questions
+## Lab 04 data and questions
 
 Each fixed synthetic CSV contains 600 examples with a predefined split of 360 train, 120 validation and 120 test rows. No downloads or API keys are needed after setup. IDs identify rows only. Fit preprocessing on training data, select settings on validation data and reserve test results for the final audit.
 
@@ -51,7 +51,7 @@ Each fixed synthetic CSV contains 600 examples with a predefined split of 360 tr
 With the environment active in the repository root, run
 
 ```sh
-python -m jupyter nbconvert --execute --to notebook Lab01.ipynb --output Lab01.executed.ipynb
+python -m jupyter nbconvert --execute --to notebook Lab04.ipynb --output Lab04.executed.ipynb
 ```
 
 The executed copy is ignored by Git. The original notebook ships without outputs so you can work through each prediction first.
